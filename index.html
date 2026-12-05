@@ -407,6 +407,16 @@
     border: 2px solid var(--gold-dim); border-radius: 12px; padding: 3rem;
     text-align: center;
   }
+  .pricing-row { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:1.5rem; max-width:1150px; margin:3rem auto 0; align-items:stretch; }
+  .pricing-row .pricing-card { margin:0; max-width:none; padding:2.25rem 1.75rem; display:flex; flex-direction:column; }
+  .pricing-row .pricing-card .pricing-price { font-size:4rem; }
+  .pricing-row .pricing-card .pricing-cta { margin-top:auto; }
+  .pay-link { display:block; margin-top:0.9rem; color:var(--gold); font-weight:700; font-size:0.95rem; text-decoration:underline; text-underline-offset:3px; }
+  .pay-link:hover { color:var(--gold-light); }
+  .pay-note { max-width:780px; margin:2rem auto 0; color:var(--white-dim); font-size:0.95rem; line-height:1.7; }
+  .pay-note a { color:var(--gold); font-weight:700; }
+  .pricing-card.featured { border-color:var(--gold); box-shadow:0 0 0 1px var(--gold), 0 18px 40px rgba(0,0,0,0.35); }
+  .pricing-save { color:var(--gold); font-weight:700; font-size:0.9rem; margin:-1rem 0 1.5rem; }
   .pricing-badge {
     display: inline-block; margin-bottom: 1.5rem;
     background: var(--gold); color: var(--navy);
@@ -593,6 +603,7 @@
   <div class="nav-logo">Veteran<span>Claim</span>Pro</div>
   <ul class="nav-links">
     <li><a href="#nexus">Nexus Letters</a></li>
+    <li><a href="#dbq">DBQs</a></li>
     <li><a href="#process">How It Works</a></li>
     <li><a href="#features">App Features</a></li>
     <li><a href="#pricing">Pricing</a></li>
@@ -672,7 +683,7 @@
     </p>
     <div class="savings-callout">
       <h3>$749.99 gets you up to 3 signed Nexus Letters from providers who've lived this process themselves.</h3>
-      <p>Our network is made up of licensed medical providers who are veterans and have personally gone through VA disability claims — they know exactly what a rater is trained to look for, because they've been on the other side of the exam table too.</p>
+      <p><strong>Need more than 3? Additional letters are $250 each.</strong> Our network is made up of licensed medical providers who are veterans and have personally gone through VA disability claims — they know exactly what a rater is trained to look for, because they've been on the other side of the exam table too.</p>
     </div>
     <div style="max-width:800px; margin:0 auto 3rem; padding:1.75rem 2rem; border-left:3px solid var(--red-bright); background:rgba(185,28,28,0.08); border-radius:4px;">
       <h4 style="color:var(--red-bright); font-size:0.95rem; font-weight:700; letter-spacing:0.05em; text-transform:uppercase; margin-bottom:0.75rem;">⚠ What a lot of veterans don't realize</h4>
@@ -703,6 +714,48 @@
     <div style="text-align:center; margin-top:2.5rem;">
       <a href="#contact" class="btn-primary">Order Your Nexus Letters →</a>
       <p class="pricing-sub" style="margin-top:0.75rem;">Submit your info below and a provider will follow up with next steps.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- DBQ SERVICES -->
+<section class="solution-section" id="dbq">
+  <div class="section-inner">
+    <div class="section-label">DBQ Services</div>
+    <h2 class="section-title">Show the VA <span class="gold">How Severe It Really Is</span></h2>
+    <p class="section-body">
+      A Nexus Letter proves your condition is connected to your service. A Disability Benefits Questionnaire (DBQ) shows how severe it is today, using the exact criteria the VA rates on. Many claims need both: one for service connection, one for the rating. A DBQ is also strong new evidence when you're asking for an increase on a condition that has gotten worse.
+    </p>
+    <div class="solution-grid">
+      <div class="solution-card">
+        <div class="card-icon">🩺</div>
+        <h3>A Real Exam, Not a Form Fill</h3>
+        <p>Every DBQ is completed by a licensed veteran provider after an actual evaluation, on the VA's current official form. Some conditions, like joints and the spine, need hands-on measurements; we'll tell you up front if an in-person exam is required.</p>
+        <div class="card-badge">VA's official DBQ forms</div>
+      </div>
+      <div class="solution-card">
+        <div class="card-icon">📋</div>
+        <h3>Pay Only for What You Need</h3>
+        <p>Need one DBQ or two? You pay per DBQ, with no package required. Need nexus letters too? The Complete Evidence Package covers up to 3 of each for one flat price.</p>
+        <div class="card-badge">$399.99 per DBQ</div>
+      </div>
+      <div class="solution-card">
+        <div class="card-icon">🤝</div>
+        <h3>Built to Work With Your Nexus Letter</h3>
+        <p>When the same provider team writes your nexus letter and completes your DBQ, your evidence tells one consistent story: what you have, why it's connected to service, and how much it affects your life.</p>
+        <div class="card-badge">One consistent case</div>
+      </div>
+    </div>
+    <div style="max-width:800px; margin:2.5rem auto 0; padding:1.25rem 1.75rem; border-left:3px solid var(--gold); background:rgba(201,168,76,0.06); border-radius:4px;">
+      <p style="color:var(--white-dim); line-height:1.7; font-size:0.95rem;">
+        <strong style="color:var(--white);">Please note:</strong> we don't provide mental health DBQs (PTSD, depression, anxiety, or other mental health conditions). If you need one, we'll point you to a qualified mental health provider or a free accredited VSO.
+      </p>
+    </div>
+    <div style="text-align:center; margin-top:2.5rem;">
+      <a href="#pricing" class="btn-primary">See DBQ Pricing →</a>
+      <p class="pricing-sub" style="margin-top:0.75rem;">Not sure if you need a DBQ? Ask during your free consultation.</p>
     </div>
   </div>
 </section>
@@ -1108,28 +1161,28 @@
 <!-- COMPENSATION TABLE -->
 <section class="comp-section">
   <div class="section-inner">
-    <div class="section-label">2026 VA Compensation Rates</div>
+    <div class="section-label">2027 VA Compensation Rates</div>
     <h2 class="section-title">Know What <span class="gold">You're Fighting For</span></h2>
     <p class="section-body">
-      These are the 2026 monthly compensation rates for a veteran with no dependents. Every rating point matters. Going from 70% to 100%? That's an extra $2,117 per month — tax-free — for life. VeteranClaimPro is built to help you get every point you've earned.
+      These are the 2027 monthly compensation rates for a veteran with no dependents. Every rating point matters. Going from 70% to 100%? That's an extra $2,206 per month — tax-free — for life. VeteranClaimPro is built to help you get every point you've earned.
     </p>
     <div class="comp-grid">
-      <div class="comp-card"><div class="comp-rating">10%</div><div class="comp-monthly">$175.51/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
-      <div class="comp-card"><div class="comp-rating">20%</div><div class="comp-monthly">$346.95/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
-      <div class="comp-card"><div class="comp-rating">30%</div><div class="comp-monthly">$537.42/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
-      <div class="comp-card"><div class="comp-rating">40%</div><div class="comp-monthly">$774.16/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
-      <div class="comp-card"><div class="comp-rating">50%</div><div class="comp-monthly">$1,102.04/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
-      <div class="comp-card"><div class="comp-rating">60%</div><div class="comp-monthly">$1,395.93/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
-      <div class="comp-card"><div class="comp-rating">70%</div><div class="comp-monthly">$1,759.19/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
-      <div class="comp-card"><div class="comp-rating">80%</div><div class="comp-monthly">$2,044.89/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
-      <div class="comp-card"><div class="comp-rating">90%</div><div class="comp-monthly">$2,297.96/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
+      <div class="comp-card"><div class="comp-rating">10%</div><div class="comp-monthly">$186.92/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
+      <div class="comp-card"><div class="comp-rating">20%</div><div class="comp-monthly">$369.50/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
+      <div class="comp-card"><div class="comp-rating">30%</div><div class="comp-monthly">$572.36/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
+      <div class="comp-card"><div class="comp-rating">40%</div><div class="comp-monthly">$824.49/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
+      <div class="comp-card"><div class="comp-rating">50%</div><div class="comp-monthly">$1,173.68/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
+      <div class="comp-card"><div class="comp-rating">60%</div><div class="comp-monthly">$1,486.68/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
+      <div class="comp-card"><div class="comp-rating">70%</div><div class="comp-monthly">$1,873.55/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
+      <div class="comp-card"><div class="comp-rating">80%</div><div class="comp-monthly">$2,177.83/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
+      <div class="comp-card"><div class="comp-rating">90%</div><div class="comp-monthly">$2,447.34/mo</div><div class="comp-label">Monthly Tax-Free</div></div>
       <div class="comp-card" style="border-color:var(--gold-dim); background:rgba(201,168,76,0.08)">
         <div class="comp-rating" style="font-size:2.8rem;">100%</div>
-        <div class="comp-monthly" style="font-size:1.3rem; color:var(--gold);">$3,876.64/mo</div>
+        <div class="comp-monthly" style="font-size:1.3rem; color:var(--gold);">$4,080.37/mo</div>
         <div class="comp-label">Monthly Tax-Free</div>
       </div>
     </div>
-    <p class="comp-note">Source: VA.gov 2026 compensation tables. Rates shown for veteran alone (no dependents). Use the Dependency Claims Calculator in the app to see your full entitlement with spouse and dependents.</p>
+    <p class="comp-note">Source: VA 2027 compensation rates (3.6% COLA, effective Dec. 1, 2026). Rates shown for veteran alone (no dependents). Use the Dependency Claims Calculator in the app to see your full entitlement with spouse and dependents.</p>
   </div>
 </section>
 
@@ -1140,22 +1193,61 @@
   <div class="section-inner" style="text-align:center;">
     <div class="section-label">Pricing</div>
     <h2 class="section-title">Real Letters. <span class="gold">Real Price. No Surprises.</span></h2>
-    <p class="section-body" style="margin: 0 auto 1rem;">No percentage of your back pay. No per-letter upcharges. One flat price for up to 3 signed Nexus Letters — plus an optional companion app for everything else.</p>
+    <p class="section-body" style="margin: 0 auto 1rem;">No percentage of your back pay. No hidden fees. Flat prices for signed Nexus Letters and DBQs — plus an optional companion app for everything else.</p>
 
+    <div class="pricing-row">
     <div class="pricing-card">
-      <div class="pricing-badge">⭐ Nexus Letter Package</div>
-      <div class="pricing-price"><sup>$</sup>749<span style="font-size:3rem">.99</span></div>
-      <div class="pricing-period">One-time · Up to 3 signed letters · Free rewrites if required</div>
+      <div class="pricing-badge">Nexus Letter Package</div>
+      <div class="pricing-price"><sup>$</sup>749<span style="font-size:2.5rem">.99</span></div>
+      <div class="pricing-period">One-time · Up to 3 signed letters</div>
       <ul class="pricing-features">
         <li><span class="check-icon">✦</span>Up to 3 Nexus Letters, written for your specific conditions</li>
         <li><span class="check-icon">✦</span>Reviewed and signed by a licensed veteran provider</li>
         <li><span class="check-icon">✦</span>Providers who've personally gone through the VA claims process</li>
         <li><span class="check-icon">✦</span>Free rewrites if the VA requests revisions</li>
+        <li><span class="check-icon">✦</span>Additional letters $250 each</li>
         <li><span class="check-icon">✦</span>No percentage of your back pay, ever</li>
       </ul>
-      <a href="#contact" class="pricing-cta">Order Your Nexus Letters →</a>
-      <p class="pricing-sub">Submit your info and a provider will follow up with next steps</p>
+      <a href="#contact" class="pricing-cta">Start With a Free Consultation →</a>
+      <a href="https://buy.stripe.com/eVq9AS9lhdQA940fhd2B200" target="_blank" rel="noopener" class="pay-link">Already approved? Pay $749.99 securely →</a>
+      <p class="pricing-sub">Secure checkout by Stripe · Card, Apple Pay, or pay over time</p>
     </div>
+
+    <div class="pricing-card featured">
+      <div class="pricing-badge">⭐ Complete Evidence Package</div>
+      <div class="pricing-price"><sup>$</sup>1,399<span style="font-size:2.5rem">.99</span></div>
+      <div class="pricing-period">Up to 3 Nexus Letters + up to 3 DBQs</div>
+      <p class="pricing-save">Best value for service connection and your rating</p>
+      <ul class="pricing-features">
+        <li><span class="check-icon">✦</span>Up to 3 signed Nexus Letters</li>
+        <li><span class="check-icon">✦</span>Up to 3 DBQs on the VA's official forms</li>
+        <li><span class="check-icon">✦</span>One provider team, one consistent case</li>
+        <li><span class="check-icon">✦</span>Free Nexus Letter rewrites if required</li>
+        <li><span class="check-icon">✦</span>Additional letters or DBQs $250 each</li>
+      </ul>
+      <a href="#contact" class="pricing-cta">Start With a Free Consultation →</a>
+      <a href="https://buy.stripe.com/00w3cuapl3bW2FC6KH2B201" target="_blank" rel="noopener" class="pay-link">Already approved? Pay $1,399.99 securely →</a>
+      <p class="pricing-sub">Secure checkout by Stripe · Card, Apple Pay, or pay over time</p>
+    </div>
+
+    <div class="pricing-card">
+      <div class="pricing-badge">DBQs</div>
+      <div class="pricing-price"><sup>$</sup>399<span style="font-size:2.5rem">.99</span></div>
+      <div class="pricing-period">Per DBQ · Pay only for what you need</div>
+      <ul class="pricing-features">
+        <li><span class="check-icon">✦</span>Completed by a licensed veteran provider</li>
+        <li><span class="check-icon">✦</span>Real evaluation, on the VA's current DBQ form</li>
+        <li><span class="check-icon">✦</span>Single DBQ only: $449.99</li>
+        <li><span class="check-icon">✦</span>Physical conditions only (no mental health DBQs)</li>
+        <li><span class="check-icon">✦</span>No percentage of your back pay, ever</li>
+      </ul>
+      <a href="#contact" class="pricing-cta">Start With a Free Consultation →</a>
+      <a href="https://buy.stripe.com/9B600i0OL7sca84c512B202" target="_blank" rel="noopener" class="pay-link">Already approved? Pay $399.99 per DBQ →</a>
+      <a href="https://buy.stripe.com/3cI6oG40X8wgeokd952B203" target="_blank" rel="noopener" class="pay-link">Only need one DBQ? Pay $449.99 →</a>
+      <p class="pricing-sub">Secure checkout by Stripe · Card, Apple Pay, or pay over time</p>
+    </div>
+    </div>
+    <p class="pay-note"><strong style="color:var(--white);">How it works:</strong> start with a free consultation. Once a provider confirms your records can support your claim, pay securely through Stripe and we'll get started. Need more than 3 letters or DBQs? <a href="https://buy.stripe.com/4gM6oG551bIsfsofhd2B204" target="_blank" rel="noopener">Additional letters or DBQs are $250 each →</a></p>
 
     <div style="margin-top:3rem; max-width:480px; margin-left:auto; margin-right:auto; border:1px solid var(--border); border-radius:12px; padding:2rem; background:rgba(255,255,255,0.02);">
       <div class="section-label" style="text-align:center; margin-bottom:0.75rem;">Optional Companion</div>
@@ -1297,7 +1389,15 @@
       </div>
       <div class="faq-item">
         <div class="faq-q" onclick="toggleFaq(this)">Can I get letters for more than one condition?<span class="faq-toggle">+</span></div>
-        <div class="faq-a">Yes. The $749.99 package covers up to 3 signed Nexus Letters, so you can cover a primary condition and its secondaries, or multiple separate conditions, under one price.</div>
+        <div class="faq-a">Yes. The $749.99 package covers up to 3 signed Nexus Letters, so you can cover a primary condition and its secondaries, or multiple separate conditions, under one price. Need more than 3? Additional letters are $250 each.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What's a DBQ, and do I need one?<span class="faq-toggle">+</span></div>
+        <div class="faq-a">A Disability Benefits Questionnaire (DBQ) is the VA's standard medical form for documenting how severe a condition is, using the same criteria the VA rates on. A Nexus Letter shows your condition is connected to service; a DBQ shows how severe it is. Many claims benefit from both, especially new claims and requests for an increase. We'll tell you honestly during your free consultation whether a DBQ would help your claim.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">How much do DBQs cost?<span class="faq-toggle">+</span></div>
+        <div class="faq-a">DBQs are $399.99 each, or $449.99 if you only need one. If you also need Nexus Letters, the Complete Evidence Package covers up to 3 Nexus Letters and up to 3 DBQs for $1,399.99. We don't provide mental health DBQs (PTSD, depression, anxiety); if you need one, we'll point you to a qualified provider or a free accredited VSO.</div>
       </div>
       <div class="faq-item">
         <div class="faq-q" onclick="toggleFaq(this)">How is this different from the Nexus Letter generator in the app?<span class="faq-toggle">+</span></div>
@@ -1395,7 +1495,7 @@
         <form class="contact-form" onsubmit="handleContact(event)">
           <input id="cf-name" type="text" placeholder="Your name" required>
           <input id="cf-email" type="email" placeholder="Email address" required>
-          <input id="cf-subject" type="text" placeholder="Subject (Nexus Letter Order / Support / VSO Partnership / Other)">
+          <input id="cf-subject" type="text" placeholder="Subject (Nexus Letters / DBQs / Support / VSO Partnership / Other)">
           <textarea id="cf-message" rows="5" placeholder="How can we help?" required></textarea>
           <button type="submit">Send Message</button>
         </form>
@@ -1410,6 +1510,7 @@
     <div class="footer-logo">VeteranClaimPro</div>
     <ul class="footer-links">
       <li><a href="#nexus">Nexus Letters</a></li>
+    <li><a href="#dbq">DBQs</a></li>
       <li><a href="#process">How It Works</a></li>
       <li><a href="#features">App Features</a></li>
       <li><a href="#pricing">Pricing</a></li>
